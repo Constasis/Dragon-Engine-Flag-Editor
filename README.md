@@ -1,7 +1,7 @@
 ![Banner](https://github.com/user-attachments/assets/eb63285d-4161-4e24-bee5-aa99e4555935)
 =====
 
-This is small web app that I've built to help edit and generate character flags found in character_model_model_data.bin in the database archive of Dragon Engine-based games.
+This is a small web app that I've built to help edit and generate character flags found in character_model_model_data.bin in the database archive of Dragon Engine-based games.
 
 <br/>
 
